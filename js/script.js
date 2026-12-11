@@ -187,3 +187,62 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+//Menu de Gigi Cookies//
+const menuGigiCookies = [
+    {
+      id: 1,
+      nombre: "Las Clasicas Gigi Cookies",
+      categoria: "Galletas",
+      image:"img/imagen5.jpg",
+      etiqueta: "Galletas",
+      descripcion: "Galletas crujientes con chocolate y nuez.",
+      precio: 60
+    },
+    {
+      id: 2,
+      nombre: "Gigi Doble Chocolate",
+      categoria: "Galletas",
+      image:"img/imagen6.jpg",
+      etiqueta: "Galletas premium",
+      descripcion: "Galletas ricas con doble chocolate.",
+      precio: 65
+    },
+    {
+      id: 3,
+      nombre: "La comegalletas",
+      categoria: "premium",
+      image:"img/imagen7.jpg",
+      etiqueta: "galletas premium",
+      descripcion: "Galletas con color y sabor intenso.",
+      precio: 115
+    },
+    {
+      id: 4,
+      nombre: "Cookies",
+      categoria: "galletas",
+      image:"img/imagen8.jpg",
+      etiqueta: "Galletas",
+      descripcion: "Galletas crujientes .",
+      precio: 60
+    },
+    {
+      id: 5,
+      nombre: "Galleta de otoño",
+      categoria: "Galletas",
+      image:"img/imagen9.jpg",
+      etiqueta: "Premium",
+      descripcion: "Galletas con sabor unico",
+      precio: 65
+    },
+    {
+      id: 6,
+      nombre: "La clasica",
+      categoria: "Galletas",
+      image:"img/imagen10.jpg",
+      etiqueta: "Galletas",
+      descripcion: "Galletas de chocolate",
+      precio: 75
+    },
+ 
+  ];
