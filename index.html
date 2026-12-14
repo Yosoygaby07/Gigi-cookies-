@@ -1,3 +1,4 @@
+
 <!--Nombre:-->
 <!--Asignatura:Programacion y desarrollo de aplicaciones web-->
 <!--======================================-->
@@ -8,18 +9,15 @@
         <!--Fecha:04 de diciembre-->
 <!--=======================================-->
 
-
-
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-    <!--Meta datos-->
 <head>
-  <meta charset="UTF-8">
-  <meta name="description" content="Desarrollo web de galletas tipo crumbl">
-  <meta name="author" content="Gabriela Rojas">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
+    <!--Meta datos-->
+    <meta charset="UTF-8">
+    <meta name="description" content="Desarrollo web de galletas tipo crumbl">
+    <meta name="author" content="Gabriela Rojas">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Galletas Caseras Gigi cookies</title>
 <!--ENLACES PARA EL TIPO DE LA LETRA-->
 
@@ -27,32 +25,30 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
 
-
 <!--ENLACE PARA EL TIPO EL ESTILO, STYLE.CSS-->
 <link rel="stylesheet" href="css/style.css">
-
 
 </head>
 
 <!--============INICIO DEL BODY==============-->
- <body>
+<body>
 
 <!--Encabezado y barra de navegacion-->
- <header class="site-header" id="inicio-GigiCookies">
+<header class="site-header" id="inicio-GigiCookies">
     <!--Aqui va el logo de mi negocio-->
     <div class="container header-GigiCookies">
       <a href="#inicio" class="logo-GigiCookies">
-      <img src="img/logo.jpg" alt="Logo de GigiCookies" 
-class="logo-GigiCookies__img">
-
+      <img src="img/logo.jpg" alt="Logo de GigiCookies" class="logo-GigiCookies__img">
+      </a>
 
  <!--Aqui van las opciones de navegacion-->
-   
+
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="main-nav__link" href="#inicio">Inicio</a>
       <a class="main-nav__link" href="#Galletas">Galletas</a>
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
+
 <!--icono carrito de compras-->
 <div class="header-carry">
 <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
@@ -60,7 +56,6 @@ class="logo-GigiCookies__img">
           <span class="cart-trigger__label">Carrito</span>
           <span class="cart-trigger__count" id="cart-count">0</span>
         </button>
-
 </div>
 
     <!-- MODAL para pantallas pequeñas -->
@@ -68,6 +63,7 @@ class="logo-GigiCookies__img">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
   </header>
 
   <!-- Menú desplegable móvil. para el modal. -->
@@ -85,12 +81,13 @@ class="logo-GigiCookies__img">
       <h1 class="intro-title" id="intro-title">CONECTANDO<br><span>creaciones unicas</span></h1>
       <p class="intro-description">Cada galleta es una creación única que combina sabores exóticos y técnicas tradicionales.</p>
     </section>
+
   <section class="gallery" id="galeria" aria-label="Galería principal">
 <!--seccion del hero: video y las dos imagenes-->
 
   <!--aqui va el video y las dos imagenes-->
   <!--  IMAGEN 1-->
-    <article class="media-card"> 
+    <article class="media-card">
         <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
 <img
           class="media-card__media media-card__image"
@@ -98,13 +95,7 @@ class="logo-GigiCookies__img">
           alt="Foto representativa de gigi cookies"
           loading="lazy">
 
-
-
-
         <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
 
         <div class="media-card__content">
           <p class="media-card__number"> Gigi cookies</p>
@@ -112,7 +103,6 @@ class="logo-GigiCookies__img">
           <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
         </div>
       </article>
-
 
       <!--video-->
     <article class="media-card media-cardvideo" data-video-card>
@@ -130,14 +120,8 @@ class="logo-GigiCookies__img">
           Tu navegador no puede reproducir este video.
         </video>
 
-
-
-
         <!-- Capa oscura que permite leer el texto sobre el video -->
         <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
 
         <!-- Texto que aparece sobre el panel -->
         <div class="media-card__content">
@@ -146,15 +130,12 @@ class="logo-GigiCookies__img">
           <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
         </div>
 
-
-
-
         <!-- Control visible en pantallas táctiles y accesible con teclado -->
         <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
           <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶</span>
           <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
         </button>
-      </article>  
+      </article>
 
     <!--  IMAGEN 2-->
        <article class="media-card">
@@ -165,13 +146,7 @@ class="logo-GigiCookies__img">
           alt="Fotografía que representa mis proyectos"
           loading="lazy">
 
-
-
-
         <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
 
         <div class="media-card__content">
           <p class="media-card__number">gigi cookies</p>
@@ -179,13 +154,13 @@ class="logo-GigiCookies__img">
           <a class="media-card__link" href="#contacto">Ver proyectos <span aria-hidden="true">↗</span></a>
         </div>
       </article>
-    
+
 </section>
 
 <!--seccion para seleccionar los productos-->
-<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+<div class="category-bar" id="Galletas" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fa-solid fa-cookie"></i aria-hidden="true"></i> Todos
+          <i class="fa-solid fa-cookie" aria-hidden="true"></i> Todos
         </button>
         <button class="category-pill" type="button" data-category="galletas" role="tab" aria-selected="false">
           <i class="fa-solid fa-cookie" aria-hidden="true"></i> galletas
@@ -194,17 +169,15 @@ class="logo-GigiCookies__img">
           <i class="fa-solid fa-cookie" aria-hidden="true"></i> galletas-premium
         </button>
         <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
-         <i class="fa-solid fa-cookie" aria-hidden="true"></i> de temporada & amp; Extras
+         <i class="fa-solid fa-cookie" aria-hidden="true"></i> de temporada &amp; Extras
         </button>
       </div>
 
-
 <!--Seccion para el carrito de compras-->
-<div class="xxx-grid" id="xxx-grid"></div> 
+<div class="Gigicookiex-grid" id="Gigicookies-grid"></div>
 
 <!--================IMPORTANTE: CARRO DE COMPRAS=================-->
-<div class="cart-XXXX" id="cart-XXXXX" hidden></div>
-
+<div class="cart-GigiCookies" id="cart-Gigicookies" hidden></div>
 
   <!-- Panel lateral (drawer) del carrito de compras -->
   <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
@@ -215,11 +188,9 @@ class="logo-GigiCookies__img">
       </button>
     </div>
 
-
     <div class="cart-Gigicookies-body" id="cart-items">
       <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
     </div>
-
 
     <div class="cart-Gigicookies-footer">
       <div class="cart-total-row">
@@ -232,7 +203,6 @@ class="logo-GigiCookies__img">
       </div>
     </div>
   </aside>
-
 
 <!---Seccion para las promociones, ofertas o noticias -->
 <section id="contacto" class="newsletter">
@@ -251,9 +221,8 @@ class="logo-GigiCookies__img">
 
   </main>
 
-
   <!--========SECCION FOOTER==========-->
-  
+
   <footer class="footer-Gigicookies">
     <!--logo del footer-->
     <div class="container footer-grid">
@@ -272,7 +241,6 @@ class="logo-GigiCookies__img">
         </ul>
       </div>
 
-
       <div class="footer-col">
         <h4>Sucursales</h4>
         <ul>
@@ -280,7 +248,6 @@ class="logo-GigiCookies__img">
           <li><a href="#donar">Historia</a></li>
         </ul>
       </div>
-
 
       <div class="footer-col">
         <h4>QUIÉNES SOMOS</h4>
@@ -293,16 +260,14 @@ class="logo-GigiCookies__img">
   </div>
 <!-- Redes sociales -->
   <div class="footer-social">
-    <div class="container social-icons"> 
+    <div class="container social-icons">
       <a href=""><i class="fa-brands fa-facebook-f"></i></a>
       <a href="https://www.instagram.com/gabss.rj_?lqvp=cDNnNG41ZnRrN2tu&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
       <a href="https://www.tiktok.com/@gaby_rojas07" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
       <a href="" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
       <a href="" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-     
     </div>
   </div>
-
 
   </footer>
   <!--Enlaces el js de los iconos-->
@@ -311,5 +276,4 @@ class="logo-GigiCookies__img">
   <script src="js/script.js"></script>
 
 </body>
-
 </html>
